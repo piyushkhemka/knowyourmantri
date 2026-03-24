@@ -2,7 +2,22 @@
   "permissions": {
     "allow": [
       "WebSearch",
-      "Skill(ship)"
+      "Skill(ship)",
+      "Bash(npx tsc:*)",
+      "Bash(npm run:*)",
+      "Skill(browse)",
+      "Bash(B=~/.claude/skills/gstack/browse/dist/browse\n$B goto \"https://myneta.info/ls2024/\" && $B text | head -40)",
+      "Bash(B=~/.claire/skills/gstack/browse/dist/browse\nB=~/.claude/skills/gstack/browse/dist/browse\n$B goto \"https://www.myneta.info/LokSabha2024/\" && $B text | head -30)",
+      "Bash(B=~/.claude/skills/gstack/browse/dist/browse\n$B goto \"https://www.myneta.info/LokSabha2024/index.php?action=show_candidates&state_id=0&constituency_id=0&party_id=0&winner_loser=w&myvalue=0&myneta_param=&txt=PC+Mohan&submit=Search+Candidate\"\n$B links | grep \"candidate.php\")",
+      "Bash(B=~/.claude/skills/gstack/browse/dist/browse\n$B text | grep -A2 -i \"mohan\\\\|sawant\\\\|swaraj\\\\|mohol\\\\|bandyo\" | head -40)",
+      "Bash(B=~/.claude/skills/gstack/browse/dist/browse\n$B goto \"https://www.myneta.info/LokSabha2024/index.php?action=show_candidates&state_id=0&constituency_id=0&party_id=0&winner_loser=w&myvalue=0&myneta_param=&txt=Mohan&submit=Search+Candidate\" && $B text | grep -i \"mohan\\\\|bangalore\\\\|karnataka\" | head -20)",
+      "Bash(B=~/.claude/skills/gstack/browse/dist/browse\n$B js \"document.querySelector\\('table'\\) ? document.querySelector\\('table'\\).innerText.substring\\(0,2000\\) : 'no table'\")",
+      "Bash(B=~/.claude/skills/gstack/browse/dist/browse\n$B html \"body\" | grep -i \"candidate.php\\\\|mohan\\\\|bangalore\" | head -20)",
+      "Bash(B=~/.claude/skills/gstack/browse/dist/browse\n$B goto \"https://www.myneta.info/LokSabha2024/index.php?action=show_candidates&state_id=21&winner_loser=w\" && $B links | grep \"candidate.php\" | head -30)",
+      "Bash(B=~/.claude/skills/gstack/browse/dist/browse\n$B goto \"https://www.myneta.info/LokSabha2024/index.php?action=show_constituencies&state_id=21\" && $B links | grep \"constituency\\\\|candidate\" | head -20)",
+      "Bash(B=~/.claude/skills/gstack/browse/dist/browse\n$B links | grep -i \"constituency_id\\\\|mumbai\\\\|pune\" | head -20)",
+      "Bash(B=~/.claude/skills/gstack/browse/dist/browse\n$B goto \"https://www.myneta.info/LokSabha2024/index.php?action=show_candidates&constituency_id=309\"\n$B links | grep \"candidate.php\" | head -10)",
+      "Bash(gh auth:*)"
     ]
   }
 }
